@@ -1,1 +1,1 @@
-{}
+{"sales.csv": "order,region,item,qty,price\nA100,South,lassi,6,19\nA101,North,juice,8,25\nA102,West,vada,5,23\nA103,South,juice,4,25\nA104,South,tea,9,77\nA105,West,dosa,9,24\nA106,South,lassi,7,19\nA107,East,vada,5,23\nA108,South,lassi,1,19\nA109,West,vada,7,23\nA110,North,vada,4,23\nA111,West,dosa,4,24\nA112,North,tea,7,77\nA113,North,tea,4,77"}
